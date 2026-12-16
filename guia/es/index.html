@@ -1,16 +1,17 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fin del empleo — ¿se equivoca el Foro Económico Mundial?</title>
 <meta name="description" content="El Foro prevé +89 millones de empleos para 2032, pero solo consultó a grandes empresas. Descubre qué deja fuera esa cifra y arma tu plan para tener ingresos y encontrar un propósito.">
 <meta property="og:title" content="El fin del empleo: ¿se equivoca el Foro Económico Mundial?">
-<meta property="og:description" content="Seis puntos ciegos de la previsión de +89 millones de empleos y tu Plan de Continuidad de Vida. Gratis en inema.club.">
-<meta property="og:image" content="https://inematds.github.io/fim-emprego/guia/assets/banner-es.jpg">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/fim-emprego/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/fim-emprego/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/fim-emprego/guia/es/">
+<meta property="og:description" content="Seis puntos ciegos de la previsión de +89 millones de empleos y tu Plan de Continuidad de Vida. Gratis en arckhe.">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-fim-emprego/guia/assets/banner-es.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-fim-emprego/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-fim-emprego/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-fim-emprego/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
@@ -18,18 +19,18 @@
   :root{
     --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
     --txt:#e9e9ee; --mut:#9a9aa6;
-    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
-    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
-    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
-    --bad:#F0918A; --badbg:#2a1214; --ok:#7CE0C6;
+    --fill:#6C67BD; --tinta:#0a0a14; --amb-t:#6C67BD; --amb:#6C67BD;
+    --link:#6C67BD; --foco:#6C67BD; --dica:#16161e; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#cbd5e1; --azul:#3B9EFF;
+    --bad:#F0918A; --badbg:#2a1214; --ok:#6C67BD;
     color-scheme:dark;
   }
   body.light{
     --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
     --txt:#1a1a22; --mut:#5b5b68;
-    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
-    --dica:#FEF9C3; --dica-b:#EAB308;
-    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --amb-t:#1a1a22; --amb:#6C67BD; --link:#6C67BD; --foco:#1a1a22;
+    --dica:#6C67BD; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#b45309; --azul:#0b63c4;
     --bad:#A83426; --badbg:#fdecea; --ok:#0E6B55;
     color-scheme:light;
   }
@@ -40,7 +41,7 @@
   h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
   p{margin:0}
   a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light a{text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
   svg{flex:none}
   code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
@@ -54,7 +55,7 @@
   .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
   .marca{display:inline-flex;align-items:center;gap:7px}
   .marca .logo{color:var(--amb-t)}
-  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .marca .arckhe{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
   .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
   .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
   .lang{display:inline-flex;gap:2px}
@@ -67,11 +68,11 @@
   .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
   .marcao .nm{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
   .marcao .esp{font:800 clamp(.95rem,1.7vw,1.15rem)/1.25 Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--amb-t)}
-  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .2em}
   .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
   .manchete .l{display:block;text-wrap:balance}
   .manchete em{font-style:normal;color:var(--amb-t)}
-  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#6C67BD 62%)}
   .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:34em}
   .cta{display:flex;flex-wrap:wrap;gap:12px}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
@@ -183,7 +184,7 @@
   .medido{border-left:3px solid var(--fill);padding-left:12px;font-weight:500}
   .msgs{display:grid;gap:10px;margin-top:6px}
   .msg{background:#1f2c33;color:#e9edef;border-radius:14px 14px 14px 4px;padding:12px 14px;font-size:.97rem;max-width:30em}
-  .msg u{color:#53bdeb;text-decoration:underline}
+  .msg u{color:#697B93;text-decoration:underline}
   .lista{list-style:none;margin:0;padding:0}
   .lista li{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line)}
   .lista li:first-child{border-top:none}
@@ -240,7 +241,7 @@
   footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
   footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
   footer a{color:var(--mut)}
-  footer a.inema{color:var(--sky)}
+  footer a.arckhe{color:var(--sky)}
   .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
 
   @media (max-width:900px){
@@ -314,9 +315,7 @@
   <span class="marca">
     <a class="logo" href="#top">⏳ Fin del empleo</a>
     <span class="sep" aria-hidden="true">|</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <span class="sep" aria-hidden="true">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="arckhe" href="https://arckhe" target="_blank" rel="noopener">ARCKHÉ AI</a>
   </span>
   <nav class="menu" aria-label="Secciones"><a href="#jeitos">6 puntos ciegos</a><a href="#importantes">Preguntas</a><a href="#comecar">En la práctica</a><a href="#prova">Medido</a></nav>
   <span class="lang" aria-label="Idioma"><a href="../">PT</a><a href="../en/">EN</a><a class="on" aria-current="true" href="./">ES</a></span>
@@ -353,9 +352,9 @@
 <ul class="tres-j">
 <li>los 6 puntos ciegos de la previsión del Foro Económico Mundial y qué es un hecho y qué es una opinión;</li>
 <li>lo que dicen quienes desarrollan la IA, con un enlace para cada cita;</li>
-<li>los cálculos de INEMA en un simulador que puedes consultar y tu Plan de Continuidad de la Vida (PCV) para armar con la IA.</li>
+<li>los cálculos de ARCKHÉ AI en un simulador que puedes consultar y tu Plan de Continuidad de la Vida (PCV) para armar con la IA.</li>
 </ul>
-<p class="mut">Aquí verás dos términos con frecuencia: un <strong>agente</strong> es una IA que puede conversar y hacer tareas por su cuenta (atiende a clientes, prepara hojas de cálculo, publica). La escala <strong>AL1 a AL5</strong> mide cuánto trabajo ya se hace sin intervención humana. En AL1 haces todo. En AL5, las tareas rutinarias se hacen solas y las personas solo toman decisiones y resuelven excepciones. Los cálculos de INEMA sirven para probar planes mediante simulaciones, sin predecir el futuro. El saldo positivo que proyecta el Foro es posible. El análisis muestra qué aspectos quedan fuera de su previsión.</p>
+<p class="mut">Aquí verás dos términos con frecuencia: un <strong>agente</strong> es una IA que puede conversar y hacer tareas por su cuenta (atiende a clientes, prepara hojas de cálculo, publica). La escala <strong>AL1 a AL5</strong> mide cuánto trabajo ya se hace sin intervención humana. En AL1 haces todo. En AL5, las tareas rutinarias se hacen solas y las personas solo toman decisiones y resuelven excepciones. Los cálculos de ARCKHÉ AI sirven para probar planes mediante simulaciones, sin predecir el futuro. El saldo positivo que proyecta el Foro es posible. El análisis muestra qué aspectos quedan fuera de su previsión.</p>
 <h2 style="margin-top:44px">Lo que dijo el Foro Económico Mundial</h2>
 <p class="sub">En diciembre de 2026, el Foro publicó el Future of Jobs Report 2027. Prevé que hasta 2032 se crearán 217 millones de empleos y se eliminarán 128 millones, con un saldo de 89 millones más. Si solo se toma en cuenta la inteligencia artificial, el saldo queda cerca de cero: 19 millones de empleos creados y 18 millones eliminados. El propio informe advierte que sus datos cubren cerca del 48% del empleo mundial. Por eso, el resultado solo se aplica a la parte que estudió.</p>
 
@@ -415,7 +414,7 @@
 <section id="jeitos"><div class="wrap">
 <p class="kicker">Los 6 puntos ciegos</p>
 <h2>Seis cosas que la proyección de +89 millones pasa por alto</h2>
-<p class="sub">La tesis, en una frase: les preguntamos a las empresas del pasado cuántos empleos crearán en el futuro. Mientras tanto, las empresas del futuro se están creando hoy para depender cada vez menos de sus empleados. Las cifras marcadas como simulación son de INEMA.</p>
+<p class="sub">La tesis, en una frase: les preguntamos a las empresas del pasado cuántos empleos crearán en el futuro. Mientras tanto, las empresas del futuro se están creando hoy para depender cada vez menos de sus empleados. Las cifras marcadas como simulación son de ARCKHÉ AI.</p>
 <div class="jeitos-l">
 
 <article class="jeito-l">
@@ -470,7 +469,7 @@
 <p class="num">Punto ciego 3</p>
 <h3>El puesto que nunca se creará</h3>
 <p class="bom">Como no se registra como despido, queda fuera de las estadísticas.</p>
-<p>En la simulación de INEMA, tres empresas alcanzan la misma capacidad en cinco años. La tradicional llega con 500 personas, la que delega procesos a agentes con 100 y la que funciona sola con 10. Los primeros puestos en verse afectados son los de nivel inicial, a los que postula quien busca su primer empleo.</p>
+<p>En la simulación de ARCKHÉ AI, tres empresas alcanzan la misma capacidad en cinco años. La tradicional llega con 500 personas, la que delega procesos a agentes con 100 y la que funciona sola con 10. Los primeros puestos en verse afectados son los de nivel inicial, a los que postula quien busca su primer empleo.</p>
 <p class="analogia">Como en el día a día: una tienda abre una sucursal con una caja de autoservicio. Nadie perdió su empleo. El puesto de cajero nunca se creó.</p>
 <ul class="chips"><li>simulación: 500 × 100 × 10</li><li>señal: puestos de nivel inicial</li></ul>
 </div>
@@ -678,7 +677,7 @@
 <button class="btn" id="copiar" type="button">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span id="copiarTxt">Copiar la instrucción</span></button>
 </div>
-<pre id="pedidoTxt">Quiero armar mi Plan de Continuidad de Vida (PCV), del proyecto "O fim do emprego" de INEMA.CLUB (https://github.com/inematds/fim-emprego).
+<pre id="pedidoTxt">Quiero armar mi Plan de Continuidad de Vida (PCV), del proyecto "O fim do emprego" de ARCKHÉ AI (https://github.com/linnoff88-dev/arckhe-fim-emprego).
 
 Contexto: el Foro Económico Mundial prevé +89 millones de empleos para 2032. Consultó a 1.568 grandes empresas (500+ empleados) y el propio informe aclara que el resultado no se puede generalizar a todo el empleo mundial. Las empresas pequeñas que usan IA desde el inicio pueden crecer casi sin contratar personal.
 
@@ -693,9 +692,9 @@ Al final, entrégame el PCV completo. Incluye una tabla con mis fuentes de ingre
 </div>
 <span aria-live="polite" class="vh" id="aviso" role="status"></span>
 <div class="cartoes3">
-<div class="bloco"><h3>¿Solo quieres entender el tema sin hacer el plan?</h3><p class="mut">Lee el <a href="https://github.com/inematds/fim-emprego/blob/main/ANALISE.md" target="_blank" rel="noopener">análisis completo de Nei, con sus fuentes</a> (en portugués).</p></div>
-<div class="bloco"><h3>¿Dónde lo descargo?</h3><p class="mut">No hay nada que instalar. Solo hay texto y un simulador pequeño. El repositorio está en <a href="https://github.com/inematds/fim-emprego" target="_blank" rel="noopener">github.com/inematds/fim-emprego</a>.</p></div>
-<div class="bloco"><h3>¿Tienes perfil técnico?</h3><p class="mut">Los comandos del simulador y las pruebas están en el <a href="https://github.com/inematds/fim-emprego/blob/main/README.es.md" target="_blank" rel="noopener">README</a>.</p></div>
+<div class="bloco"><h3>¿Solo quieres entender el tema sin hacer el plan?</h3><p class="mut">Lee el <a href="https://github.com/linnoff88-dev/arckhe-fim-emprego/blob/main/ANALISE.md" target="_blank" rel="noopener">análisis completo de Nei, con sus fuentes</a> (en portugués).</p></div>
+<div class="bloco"><h3>¿Dónde lo descargo?</h3><p class="mut">No hay nada que instalar. Solo hay texto y un simulador pequeño. El repositorio está en <a href="https://github.com/linnoff88-dev/arckhe-fim-emprego" target="_blank" rel="noopener">github.com/linnoff88-dev/arckhe-fim-emprego</a>.</p></div>
+<div class="bloco"><h3>¿Tienes perfil técnico?</h3><p class="mut">Los comandos del simulador y las pruebas están en el <a href="https://github.com/linnoff88-dev/arckhe-fim-emprego/blob/main/README.es.md" target="_blank" rel="noopener">README</a>.</p></div>
 </div>
 </div></div></section>
 
@@ -712,7 +711,7 @@ Al final, entrégame el PCV completo. Incluye una tabla con mis fuentes de ingre
 <div class="numero"><b>~48%</b><span>del empleo mundial sirve de base para la proyección. El informe indica que el resultado no debe aplicarse al resto.</span></div>
 <div class="numero"><b>19%</b><span>por debajo de lo esperado: el empleo de jóvenes de 22 a 25 años en los puestos más expuestos a la IA (Stanford, agosto de 2026).</span></div>
 </div>
-<p class="sub" style="font-size:.93rem">Fuentes: Foro Económico Mundial, Future of Jobs Report 2027 (diciembre de 2026), capítulo 2 y anexo metodológico; Stanford Digital Economy Lab. Los enlaces que respaldan cada afirmación están en la <a href="https://github.com/inematds/fim-emprego/blob/main/pesquisa/vozes-da-ia.md" target="_blank" rel="noopener">investigación del kit</a> (en portugués).</p>
+<p class="sub" style="font-size:.93rem">Fuentes: Foro Económico Mundial, Future of Jobs Report 2027 (diciembre de 2026), capítulo 2 y anexo metodológico; Stanford Digital Economy Lab. Los enlaces que respaldan cada afirmación están en la <a href="https://github.com/linnoff88-dev/arckhe-fim-emprego/blob/main/pesquisa/vozes-da-ia.md" target="_blank" rel="noopener">investigación del kit</a> (en portugués).</p>
 </div></section>
 
 <section id="perguntas"><div class="wrap"><div class="col">
@@ -720,28 +719,28 @@ Al final, entrégame el PCV completo. Incluye una tabla con mis fuentes de ingre
 <h2>Preguntas antes de empezar</h2>
 <div class="faq">
 <details><summary>¿Entonces el Foro mintió?</summary><p>No. El informe es serio y explica sus propios límites. La idea es que refleja la opinión de las grandes empresas que ya existen. Es probable que el cambio se vea primero en las que todavía están por nacer.</p></details>
-<details><summary>¿Son reales las cifras de pasar de 100 a 11 personas?</summary><p>Son cifras de una simulación de INEMA para poner a prueba los planes. Solo se cumplen si la empresa mantiene el volumen de trabajo, la calidad y los plazos al incluir la supervisión, las correcciones y el mantenimiento de los agentes. El simulador muestra el cálculo.</p></details>
+<details><summary>¿Son reales las cifras de pasar de 100 a 11 personas?</summary><p>Son cifras de una simulación de ARCKHÉ AI para poner a prueba los planes. Solo se cumplen si la empresa mantiene el volumen de trabajo, la calidad y los plazos al incluir la supervisión, las correcciones y el mantenimiento de los agentes. El simulador muestra el cálculo.</p></details>
 <details><summary>¿Cuesta algo?</summary><p>No. El análisis, la plantilla del plan y el simulador son de acceso libre y gratuito. Puedes usar la IA para armar el plan desde tu propia cuenta, incluso con la versión gratis.</p></details>
 <details><summary>¿La IA va a guardar mis datos?</summary><p>Depende de la IA que uses. Si prefieres reservarte las cifras exactas, usa estimaciones como "cerca de la mitad de mis ingresos".</p></details>
-<details><summary>¿Qué significan AL1 a AL5?</summary><p>Son los niveles de la escala de autonomía de INEMA. En AL1 haces el trabajo. En AL2 la IA te ayuda. En AL3 delegas procesos. En AL4 la IA hace el trabajo y tú lo revisas y apruebas. En AL5 las tareas de rutina se hacen solas y las personas fijan objetivos y resuelven las excepciones.</p></details>
-<details><summary>¿Y los robots humanoides?</summary><p>El Foro prevé que la robótica creará 10 millones de empleos y eliminará 9 millones de aquí a 2032. En una simulación de INEMA, un humanoide que trabaje 400 horas al mes costaría R$ 8,75 por hora, frente a los R$ 27,27 por hora de una persona. Si trabaja solo 100 horas, sale más caro que una persona.</p></details>
+<details><summary>¿Qué significan AL1 a AL5?</summary><p>Son los niveles de la escala de autonomía de ARCKHÉ AI. En AL1 haces el trabajo. En AL2 la IA te ayuda. En AL3 delegas procesos. En AL4 la IA hace el trabajo y tú lo revisas y apruebas. En AL5 las tareas de rutina se hacen solas y las personas fijan objetivos y resuelven las excepciones.</p></details>
+<details><summary>¿Y los robots humanoides?</summary><p>El Foro prevé que la robótica creará 10 millones de empleos y eliminará 9 millones de aquí a 2032. En una simulación de ARCKHÉ AI, un humanoide que trabaje 400 horas al mes costaría R$ 8,75 por hora, frente a los R$ 27,27 por hora de una persona. Si trabaja solo 100 horas, sale más caro que una persona.</p></details>
 </div>
 </div></div></section>
 
 <section class="fecho"><div class="wrap">
 <h2>Si mañana la demanda de tu trabajo se redujera a la mitad, ¿de dónde vendrían tus ingresos?</h2>
-<p>El análisis y el Plan de Continuidad de Vida de Fim do Emprego están gratis en inema.club, directamente en internet.</p>
+<p>El análisis y el Plan de Continuidad de Vida de Fim do Emprego están gratis en arckhe, directamente en internet.</p>
 <div class="cta"><a class="btn" href="#comecar">Copiar la instrucción y empezar</a></div>
-<p class="tresv"><a href="https://github.com/inematds/fim-emprego/blob/main/ANALISE.md" target="_blank" rel="noopener">El análisis completo</a> · <a href="https://github.com/inematds/fim-emprego/blob/main/PCV.md" target="_blank" rel="noopener">El modelo del PCV</a> · <a href="https://github.com/inematds/fim-emprego" target="_blank" rel="noopener">El kit en GitHub</a></p>
+<p class="tresv"><a href="https://github.com/linnoff88-dev/arckhe-fim-emprego/blob/main/ANALISE.md" target="_blank" rel="noopener">El análisis completo</a> · <a href="https://github.com/linnoff88-dev/arckhe-fim-emprego/blob/main/PCV.md" target="_blank" rel="noopener">El modelo del PCV</a> · <a href="https://github.com/linnoff88-dev/arckhe-fim-emprego" target="_blank" rel="noopener">El kit en GitHub</a></p>
 </div></section>
 
 </main>
 
 <footer><div class="wrap">
   <nav aria-label="Pie de página">
-    <span>Fin del empleo · kit de INEMA</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <a href="https://github.com/inematds/fim-emprego" target="_blank" rel="noopener">GitHub</a>
+    <span>Fin del empleo · kit de ARCKHÉ AI</span>
+    <a class="arckhe" href="https://arckhe" target="_blank" rel="noopener">ARCKHÉ AI</a>
+    <a href="https://github.com/linnoff88-dev/arckhe-fim-emprego" target="_blank" rel="noopener">GitHub</a>
   </nav>
   <button class="tema" id="tema" type="button">Tema claro</button>
 </div></footer>

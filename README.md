@@ -1,14 +1,14 @@
 # O fim do emprego: o Fórum Econômico Mundial está errado?
 
-[![O fim do emprego](guia/assets/banner.jpg)](https://inematds.github.io/fim-emprego/guia/)
+[![O fim do emprego](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-fim-emprego/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-📖 **Guia:** https://inematds.github.io/fim-emprego/guia/
+📖 **Guia:** https://linnoff88-dev.github.io/arckhe-fim-emprego/guia/
 
 ## O que é
 
-Uma análise aberta e um kit gratuito do INEMA.CLUB. O Fórum Econômico Mundial prevê +89 milhões de empregos até 2032, mas ouviu só grandes empresas que já existem. Aqui você vê onde essa conta não enxerga, o que dizem as pessoas que constroem a IA, as simulações da INEMA com as contas abertas e um modelo para montar o seu Plano de Continuidade da Vida (renda e sentido). É para quem vive de salário ou de uma profissão e quer saber o que fazer agora. Para usar, basta ler e colar um pedido na sua IA.
+Uma análise aberta e um kit gratuito do ARCKHÉ AI. O Fórum Econômico Mundial prevê +89 milhões de empregos até 2032, mas ouviu só grandes empresas que já existem. Aqui você vê onde essa conta não enxerga, o que dizem as pessoas que constroem a IA, as simulações da ARCKHÉ AI com as contas abertas e um modelo para montar o seu Plano de Continuidade da Vida (renda e sentido). É para quem vive de salário ou de uma profissão e quer saber o que fazer agora. Para usar, basta ler e colar um pedido na sua IA.
 
 ## Comece aqui
 
@@ -29,9 +29,9 @@ O que é fato, o que é opinião e o que é simulação está separado na análi
 | `ANALISE.md` | O texto completo: o que o Fórum mediu, os 6 pontos cegos, as vozes da IA, as contas, quem tem chance, o sentido da vida e o PCV |
 | `PCV.md` | Modelo do Plano de Continuidade da Vida para preencher |
 | `PROMPT.md` | Pedido para a IA montar o seu PCV com você |
-| `simular.py` | Refaz as tabelas (Fórum + simulações INEMA) com as contas abertas |
+| `simular.py` | Refaz as tabelas (Fórum + simulações ARCKHÉ AI) com as contas abertas |
 | `pesquisa/vozes-da-ia.md` | O que disseram Amodei, Altman, Musk, Hinton, Bengio, Suleyman, Huang, Ng, LeCun, Brynjolfsson e Acemoglu, com link e grau de confiança |
-| `fontes/` | Os dois estudos da INEMA Tech (15/12/2026) e o texto extraído |
+| `fontes/` | Os dois estudos da ARCKHÉ AI Tech (15/12/2026) e o texto extraído |
 | `guia/` | Página em PT, EN e ES (GitHub Pages) |
 | `testes/` | Testes do simulador |
 
@@ -42,7 +42,7 @@ O que é fato, o que é opinião e o que é simulação está separado na análi
 Pré-requisito: Python 3.10+ (só biblioteca padrão). Testes com `pytest`.
 
 ```bash
-git clone https://github.com/inematds/fim-emprego.git
+git clone https://github.com/linnoff88-dev/arckhe-fim-emprego.git
 cd fim-emprego
 python3 simular.py --tudo                     # todas as tabelas
 python3 simular.py --humanoide --horas-robo 100   # e se o robô der só 100 h úteis?
@@ -64,19 +64,19 @@ grep -n "1,568 unique\|89 million\|approximately 48%\|should not be extrapolated
 
 | # | Passo | Comando / o que acontece | Quem |
 |---|---|---|---|
-| 1 | Estudo | Nei escreve os dois estudos INEMA Tech (`fontes/*.pdf`) | 🧠 |
+| 1 | Estudo | Nei escreve os dois estudos ARCKHÉ AI Tech (`fontes/*.pdf`) | 🧠 |
 | 2 | Conferir o Fórum | baixa o PDF oficial e confere cada número com `grep` (bloco acima) | 🧠 |
 | 3 | Vozes da IA | pesquisa web das falas, cada uma marcada LIDO ou SECUNDÁRIA em `pesquisa/vozes-da-ia.md`; só LIDO vai para vídeo e guia | 🤖 |
 | 4 | Análise | `ANALISE.md`: fato × opinião × simulação | 🧠 |
 | 5 | Simulador | `python3 simular.py --tudo` e `python3 -m pytest -q testes` | ⚙️ |
 | 6 | Guia | `novo-guia.py fim-emprego` → corpo → `--monta` → `--idiomas`; banners pelo Codex (`gerar-banner.sh`); `pronto-para-revisar.py` até PRONTO; revisor independente | 🧠 ⚙️ 🤖 |
-| 7 | Publicar o guia | commit + push (autor inematds) → GitHub Pages | ⚙️ |
-| 8 | Portal | skill `atualiza-portal` (card no inema.club) | 🧠 |
+| 7 | Publicar o guia | commit + push (autor linnoff88-dev) → GitHub Pages | ⚙️ |
+| 8 | Portal | skill `atualiza-portal` (card no arckhe) | 🧠 |
 | 9 | Shorts | uma ficha r7ex por tese em `~/projetos/r7ex/edicoes/2026-12-16-fim-emprego-*`; `r7ex.py checar` + `plano`; `producao.py --add` | 🧠 🤖 |
 | 10 | Avatar e montagem | timer `r7ex-producao`: estúdio HeyGen → `fazer` → revisor → v3 → fila do canal | ⚙️ |
-| 11 | Instagram e TikTok | vídeo pronto → Metricool (marca inema.tds), pelo vigia `continua` | ⚙️ |
+| 11 | Instagram e TikTok | vídeo pronto → Metricool (marca arckhe.tds), pelo vigia `continua` | ⚙️ |
 | 12 | Vídeos no guia | `guia-videos` (timer 30 min) põe os shorts e o explicativo na seção Vídeos | ⚙️ |
 
 ## Licença
 
-MIT. Conteúdo aberto e gratuito do INEMA.CLUB.
+MIT. Conteúdo aberto e gratuito do ARCKHÉ AI.

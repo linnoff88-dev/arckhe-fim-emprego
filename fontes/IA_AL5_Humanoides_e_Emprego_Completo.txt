@@ -1,4 +1,4 @@
-INEMA TECH     /   TRABALHO E TECNOLOGIA                                               15 DEZ 2026
+ARCKHÉ AI TECH     /   TRABALHO E TECNOLOGIA                                               15 DEZ 2026
 
 
 
@@ -10,8 +10,8 @@ Sim. A pesquisa do Fórum perguntou aos empregadores como pretendem usar IA e ag
 intervenção humana. A questão em aberto é quantas empresas conseguirão operar com poucas
 pessoas orientando o trabalho. [3]
 
-Como os modelos do Fórum se comparam aos da INEMA
- INEMA        Modelo operacional do Fórum                         Participação humana
+Como os modelos do Fórum se comparam aos da ARCKHÉ AI
+ ARCKHÉ AI        Modelo operacional do Fórum                         Participação humana
 
  AL1          Uso limitado de IA                                  Executa o trabalho
 
@@ -24,11 +24,11 @@ Como os modelos do Fórum se comparam aos da INEMA
  AL5          Automação completa com intervenção limitada         Orienta e define objetivos
 
 
-A correspondência é aproximada. Na INEMA, o AL5 exige que a rotina seja concluída sem
+A correspondência é aproximada. Na ARCKHÉ AI, o AL5 exige que a rotina seja concluída sem
 intervenção humana operacional. O nível mais alto do Fórum ainda admite intervenções limitadas.
 
 Expectativas para 2032
- Modelo previsto para 2032                          Equivalência INEMA                 Funções
+ Modelo previsto para 2032                          Equivalência ARCKHÉ AI                 Funções
 
  IA auxilia em tarefas ou fluxos de trabalho        AL2 e AL3                          40%
 
@@ -52,7 +52,7 @@ capacidade técnica dos agentes quanto para o ritmo de adoção pelas empresas.
 
 
 ANÁLISE DE CENÁRIOS      /   IA, AL5 E HUMANOIDES                                              01 / 08
-INEMA TECH       /   TRABALHO E TECNOLOGIA                                               15 DEZ 2026
+ARCKHÉ AI TECH       /   TRABALHO E TECNOLOGIA                                               15 DEZ 2026
 
 
 
@@ -107,7 +107,7 @@ ocupar uma nova vaga em outro setor.
 
 
 ANÁLISE DE CENÁRIOS        /   IA, AL5 E HUMANOIDES                                               02 / 08
-INEMA TECH        /   TRABALHO E TECNOLOGIA                                                     15 DEZ 2026
+ARCKHÉ AI TECH        /   TRABALHO E TECNOLOGIA                                                     15 DEZ 2026
 
 
 
@@ -115,7 +115,7 @@ O escritório com poucos gestores
 03 Como uma empresa de 100 pessoas poderia mudar
 
 No AL1, a pessoa executa o trabalho. No AL2, recebe assistência. No AL3, delega processos. No
-AL4, valida o resultado. No AL5 da INEMA, a rotina segue sem intervenção humana. As pessoas
+AL4, valida o resultado. No AL5 da ARCKHÉ AI, a rotina segue sem intervenção humana. As pessoas
 definem objetivos e tratam exceções fora da rotina.
 
 Simulação com o mesmo volume de produção
@@ -167,14 +167,14 @@ volume, poucas pessoas poderão ter dificuldade para atender toda a operação.
 
 
 ANÁLISE DE CENÁRIOS        /   IA, AL5 E HUMANOIDES                                                     03 / 08
-INEMA TECH    /   TRABALHO E TECNOLOGIA                                             15 DEZ 2026
+ARCKHÉ AI TECH    /   TRABALHO E TECNOLOGIA                                             15 DEZ 2026
 
 
 
 Como funcionaria a operação AL5
 03 Diagrama de execução, auditoria e retorno à direção
 
-Na arquitetura da INEMA, a direção define a missão. O orquestrador distribui o trabalho entre
+Na arquitetura da ARCKHÉ AI, a direção define a missão. O orquestrador distribui o trabalho entre
 agentes de gestão, operação e auditoria. Filas, vigias e registros de execução permitem
 acompanhar o trabalho e identificar exceções.
 
@@ -224,7 +224,7 @@ aprovação.
 
 
 ANÁLISE DE CENÁRIOS    /   IA, AL5 E HUMANOIDES                                             04 / 08
-INEMA TECH       /   TRABALHO E TECNOLOGIA                                                 15 DEZ 2026
+ARCKHÉ AI TECH       /   TRABALHO E TECNOLOGIA                                                 15 DEZ 2026
 
 
 
@@ -284,7 +284,7 @@ são ilustrativos e excluem integração, seguro e outros custos.
 
 
 ANÁLISE DE CENÁRIOS       /   IA, AL5 E HUMANOIDES                                                   05 / 08
-INEMA TECH    /   TRABALHO E TECNOLOGIA                                                15 DEZ 2026
+ARCKHÉ AI TECH    /   TRABALHO E TECNOLOGIA                                                15 DEZ 2026
 
 
 
@@ -346,7 +346,7 @@ manutenção, auditoria, retrabalho e falhas.
 
 
 ANÁLISE DE CENÁRIOS     /   IA, AL5 E HUMANOIDES                                               06 / 08
-INEMA TECH     /   TRABALHO E TECNOLOGIA                                                  15 DEZ 2026
+ARCKHÉ AI TECH     /   TRABALHO E TECNOLOGIA                                                  15 DEZ 2026
 
 
 
@@ -358,7 +358,7 @@ pessoas coordenam grupos de máquinas. Em outro, a automação supera a capacida
 requalificação e a falta de profissionais leva empresas a delegar decisões a agentes com pouca ou
 nenhuma supervisão. [4]
 
-08 Quatro cenários da INEMA
+08 Quatro cenários da ARCKHÉ AI
  Cenário             Autonomia e robótica                           Possível efeito
 
  Conservador         AL2 e AL3, robôs especializados                Expansão do emprego
@@ -390,7 +390,7 @@ precisam de clientes e uma oferta maior de produtos exige consumidores com poder
 
 
 ANÁLISE DE CENÁRIOS     /   IA, AL5 E HUMANOIDES                                                    07 / 08
-INEMA TECH     /   TRABALHO E TECNOLOGIA                                                   15 DEZ 2026
+ARCKHÉ AI TECH     /   TRABALHO E TECNOLOGIA                                                   15 DEZ 2026
 
 
 

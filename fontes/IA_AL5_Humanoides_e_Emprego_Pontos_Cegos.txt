@@ -1,4 +1,4 @@
-INEMA TECH     /   TRABALHO E TECNOLOGIA                                                  15 DEZ 2026
+ARCKHÉ AI TECH     /   TRABALHO E TECNOLOGIA                                                  15 DEZ 2026
 
 
 
@@ -29,7 +29,7 @@ indicador mede o valor de mercado de empresas listadas. Ele não permite conclui
 mundial tenha ficado de fora. [2]
 
 02 Seis riscos de subestimação
- Possível limitação                                                Risco na análise INEMA
+ Possível limitação                                                Risco na análise ARCKHÉ AI
  Velocidade da evolução tecnológica                                Muito alto
  Pequenas empresas fora da amostra-alvo                            Muito alto
  Surgimento de empresas que já nascem com IA                       Muito alto
@@ -37,14 +37,14 @@ mundial tenha ficado de fora. [2]
  Pressão competitiva pela automação                                Muito alto
  Limites à expansão do consumo                                     Alto
 
-Avaliação qualitativa da INEMA. Os graus de risco expressam julgamento sobre a projeção e não
+Avaliação qualitativa da ARCKHÉ AI. Os graus de risco expressam julgamento sobre a projeção e não
 representam probabilidades calculadas pelo Fórum.
 
 
 
 
 ANÁLISE DE CENÁRIOS     /   IA, AL5 E HUMANOIDES                                                01 / 07
-INEMA TECH      /   TRABALHO E TECNOLOGIA                                                   15 DEZ 2026
+ARCKHÉ AI TECH      /   TRABALHO E TECNOLOGIA                                                   15 DEZ 2026
 
 
 
@@ -68,7 +68,7 @@ negócio pode perguntar quais atividades exigirão contratação humana desde o 
 perguntas levam a escolhas diferentes.
 
 04 Pequenas empresas que já nascem com IA
-O quadro compara duas estruturas hipotéticas. Na escala da INEMA, AL2 indica assistência em
+O quadro compara duas estruturas hipotéticas. Na escala da ARCKHÉ AI, AL2 indica assistência em
 tarefas, AL3 permite delegar processos, AL4 mantém validação humana e AL5 executa a rotina sem
 intervenção operacional humana.
 
@@ -87,12 +87,12 @@ intervenção operacional humana.
    do público-alvo da pesquisa, mesmo que fosse altamente produtiva.
 
 
-Isso vale para operações com o perfil da INEMA. A quantidade de agentes, por si só, não comprova
+Isso vale para operações com o perfil da ARCKHÉ AI. A quantidade de agentes, por si só, não comprova
 equivalência de produção, qualidade ou receita entre as duas empresas.
 
 
 ANÁLISE DE CENÁRIOS      /    IA, AL5 E HUMANOIDES                                                02 / 07
-INEMA TECH      /   TRABALHO E TECNOLOGIA                                             15 DEZ 2026
+ARCKHÉ AI TECH      /   TRABALHO E TECNOLOGIA                                             15 DEZ 2026
 
 
 
@@ -143,7 +143,7 @@ parte das contratações que deixaram de ocorrer nas empresas tradicionais.
 
 
 ANÁLISE DE CENÁRIOS      /   IA, AL5 E HUMANOIDES                                            03 / 07
-INEMA TECH    /   TRABALHO E TECNOLOGIA                                                15 DEZ 2026
+ARCKHÉ AI TECH    /   TRABALHO E TECNOLOGIA                                                15 DEZ 2026
 
 
 
@@ -203,7 +203,7 @@ clientes mesmo cobrando mais.
 
 
 ANÁLISE DE CENÁRIOS     /   IA, AL5 E HUMANOIDES                                              04 / 07
-INEMA TECH      /   TRABALHO E TECNOLOGIA                                                  15 DEZ 2026
+ARCKHÉ AI TECH      /   TRABALHO E TECNOLOGIA                                                  15 DEZ 2026
 
 
 
@@ -251,7 +251,7 @@ atividades, preços menores, jornadas mais curtas e demanda adicional podem alte
 
 
 ANÁLISE DE CENÁRIOS      /   IA, AL5 E HUMANOIDES                                                  05 / 07
-INEMA TECH     /   TRABALHO E TECNOLOGIA                                                    15 DEZ 2026
+ARCKHÉ AI TECH     /   TRABALHO E TECNOLOGIA                                                    15 DEZ 2026
 
 
 
@@ -306,7 +306,7 @@ acelerar a adoção. Se os custos caírem, robôs poderão disputar também fun�
 
 
 ANÁLISE DE CENÁRIOS      /   IA, AL5 E HUMANOIDES                                                 06 / 07
-INEMA TECH     /   TRABALHO E TECNOLOGIA                                                   15 DEZ 2026
+ARCKHÉ AI TECH     /   TRABALHO E TECNOLOGIA                                                   15 DEZ 2026
 
 
 
@@ -350,7 +350,7 @@ Fontes oficiais do Fórum Econômico Mundial
 3 Estratégias de trabalho | Níveis de autonomia previstos até 2032
 
 Os links acima são clicáveis. As simulações, os graus de risco e os fluxogramas são interpretações da
-INEMA Tech.
+ARCKHÉ AI Tech.
 
 
 

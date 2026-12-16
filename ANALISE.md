@@ -1,10 +1,10 @@
 # O fim do emprego: por que eu acho que o Fórum Econômico Mundial está errado
 
-*Nei Maldaner · INEMA.CLUB · 16/12/2026*
+*Nei Maldaner · ARCKHÉ AI · 16/12/2026*
 
-Há mais de dez anos eu escrevo sobre o fim do trabalho como o conhecemos, o fim do emprego, a renda básica universal e a transformação do trabalho. Em 3 de dezembro de 2026 o Fórum Econômico Mundial publicou o *Future of Jobs Report 2027*. A manchete: **+89 milhões de empregos até 2032**. Eu li o relatório, fiz o meu estudo (os dois documentos da INEMA Tech de 15/12/2026, em `fontes/`) e reuni o que dizem as pessoas que constroem a inteligência artificial (`pesquisa/vozes-da-ia.md`).
+Há mais de dez anos eu escrevo sobre o fim do trabalho como o conhecemos, o fim do emprego, a renda básica universal e a transformação do trabalho. Em 3 de dezembro de 2026 o Fórum Econômico Mundial publicou o *Future of Jobs Report 2027*. A manchete: **+89 milhões de empregos até 2032**. Eu li o relatório, fiz o meu estudo (os dois documentos da ARCKHÉ AI Tech de 15/12/2026, em `fontes/`) e reuni o que dizem as pessoas que constroem a inteligência artificial (`pesquisa/vozes-da-ia.md`).
 
-A minha conclusão está no título. Abaixo explico por quê, separando três coisas: **o que o Fórum mediu** (fato, com fonte), **o que eu acho** (opinião, em primeira pessoa) e **as contas da INEMA** (simulações, para testar planos, não previsões).
+A minha conclusão está no título. Abaixo explico por quê, separando três coisas: **o que o Fórum mediu** (fato, com fonte), **o que eu acho** (opinião, em primeira pessoa) e **as contas da ARCKHÉ AI** (simulações, para testar planos, não previsões).
 
 ---
 
@@ -53,7 +53,7 @@ Só entram aqui as frases conferidas na página da fonte (detalhe e o que não f
 
 O que eu tiro disso: **quem constrói a IA não tem consenso**, mas a discussão deles é sobre *quanto* e *quando*, não *se*. E o primeiro sinal medido (Stanford) está exatamente onde a pesquisa do Fórum não olha: a vaga de entrada.
 
-## 4. As contas da INEMA (simulações, não previsões)
+## 4. As contas da ARCKHÉ AI (simulações, não previsões)
 
 Rode `python3 simular.py --tudo` para ver todas com as contas abertas.
 
@@ -62,7 +62,7 @@ Rode `python3 simular.py --tudo` para ver todas com as contas abertas.
 - **Humanoide × trabalhador (custo hipotético):** R$ 27,27 por hora contra R$ 8,75 se o robô der 400 horas úteis por mês. Se der só 100 horas, sobe para R$ 35, mais caro que a pessoa.
 - **Produtividade × consumo:** para manter as mesmas horas de trabalho com produtividade 10 vezes maior, a produção teria de crescer 900%.
 
-Escala de autonomia da INEMA: **AL1** a pessoa executa; **AL2** recebe assistência; **AL3** delega processos; **AL4** valida o resultado; **AL5** a rotina segue sem intervenção humana, e as pessoas definem objetivos e tratam exceções.
+Escala de autonomia da ARCKHÉ AI: **AL1** a pessoa executa; **AL2** recebe assistência; **AL3** delega processos; **AL4** valida o resultado; **AL5** a rotina segue sem intervenção humana, e as pessoas definem objetivos e tratam exceções.
 
 ## 5. Quem tem chance neste novo mundo
 
@@ -127,7 +127,7 @@ O PCV responde a uma pergunta: **se a demanda pela minha atividade cair, como su
 - Anexo metodológico: https://www.weforum.org/publications/the-future-of-jobs-report-2027/annex-report-methodology
 - Estratégias de força de trabalho (níveis de autonomia até 2032): https://www.weforum.org/publications/the-future-of-jobs-report-2027/5-workforce-strategies-outlook
 - *Four Futures for Jobs in the New Economy: AI and Talent in 2030* (jan/2026): https://reports.weforum.org/docs/WEF_Four_Futures_for_Jobs_in_the_New_Economy_AI_and_Talent_in_2030_2025.pdf
-- INEMA Tech, *IA, AL5 e o futuro do emprego* e *O que a previsão de emprego pode perder* (15/12/2026): `fontes/`
+- ARCKHÉ AI Tech, *IA, AL5 e o futuro do emprego* e *O que a previsão de emprego pode perder* (15/12/2026): `fontes/`
 - Musk, trabalho opcional: https://fortune.com/2026/01/19/when-does-elon-musk-say-work-will-be-optional-and-money-will-be-irrelevant-ai-robotics/
 - OpenResearch (NPR, jul/2024): https://www.npr.org/2024/07/19/nx-s1-5035263/basic-income-cash-aid-ai-sam-altman-silicon-valley-jobs
 - Vozes da IA, com link de cada frase: `pesquisa/vozes-da-ia.md`

@@ -3,8 +3,8 @@
 Copie o bloco abaixo, cole na IA e responda às perguntas dela.
 
 ```text
-Quero montar o meu Plano de Continuidade da Vida (PCV), do projeto "O fim do emprego" do INEMA.CLUB
-(https://github.com/inematds/fim-emprego).
+Quero montar o meu Plano de Continuidade da Vida (PCV), do projeto "O fim do emprego" do ARCKHÉ AI
+(https://github.com/linnoff88-dev/arckhe-fim-emprego).
 
 Contexto: o Fórum Econômico Mundial prevê +89 milhões de empregos até 2032, mas ouviu 1.568 grandes
 empresas (500+ funcionários) e o próprio relatório diz que o resultado não vale para o emprego mundial

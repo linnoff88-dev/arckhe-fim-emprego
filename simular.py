@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Simulador do projeto fim-emprego (INEMA.CLUB).
+"""Simulador do projeto fim-emprego (ARCKHÉ AI).
 
 Refaz, com as contas abertas, as tabelas da análise "O Fórum está errado?".
 Os números do Fórum Econômico Mundial vêm do Future of Jobs Report 2027.
-Todo o resto é SIMULAÇÃO da INEMA: hipótese para testar planos, não previsão.
+Todo o resto é SIMULAÇÃO da ARCKHÉ AI: hipótese para testar planos, não previsão.
 
 Uso:
   python3 simular.py --tudo
@@ -32,7 +32,7 @@ FORUM = {
     "robotica_eliminados_mi": 9,
 }
 
-# --- SIMULAÇÃO INEMA: empresa de 100 pessoas, mesmo volume de produção ---
+# --- SIMULAÇÃO ARCKHÉ AI: empresa de 100 pessoas, mesmo volume de produção ---
 ESCRITORIO = {
     "Atendimento": (20, 10, 4, 1),
     "Financeiro": (10, 6, 3, 1),
@@ -45,7 +45,7 @@ ESCRITORIO = {
 }
 NIVEIS = ("Tradicional", "AL3", "AL4", "AL5")
 
-# --- SIMULAÇÃO INEMA: empresas que crescem até a mesma capacidade ---
+# --- SIMULAÇÃO ARCKHÉ AI: empresas que crescem até a mesma capacidade ---
 STARTUP = {
     "1º ano": (10, 5, 1),
     "2º ano": (50, 15, 3),
@@ -119,7 +119,7 @@ def mostra_forum() -> None:
 
 
 def mostra_escritorio() -> None:
-    print("\n== SIMULAÇÃO INEMA — empresa de 100 pessoas, mesmo volume de produção")
+    print("\n== SIMULAÇÃO ARCKHÉ AI — empresa de 100 pessoas, mesmo volume de produção")
     linhas = [[d, *v] for d, v in ESCRITORIO.items()]
     tot = escritorio_totais()
     linhas.append(["Total", *tot])
